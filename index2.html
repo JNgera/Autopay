@@ -1,0 +1,131 @@
+ <?php
+// index.php
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neema Hospital Payroll Portal</title>
+    <style>
+        /* Reset some defaults */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #006699;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 10px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            width: 260px;
+            padding: 25px 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: #e6f2ff;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            color: #006699;
+            font-size: 1.3em;
+        }
+
+        .card p {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background: #eee;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 14px;
+            color: #555;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Neema Hospital Payroll Portal</h1>
+    </header>
+
+    <div class="container">
+        <a href="staff_portal.php" class="card">
+            <h3>Manage Staff Data</h3>
+            <p>Add or update staff details, overtime, and deductions</p>
+        </a>
+
+        <a href="generate_payroll.php" class="card">
+            <h3>Generate Payroll</h3>
+            <p>Calculate payroll for the selected month</p>
+        </a>
+
+        <a href="view_payroll.php" class="card">
+            <h3>View Payroll</h3>
+            <p>View payroll for all staff or a specific employee</p>
+        </a>
+
+        <a href="download_report.php" class="card">
+            <h3>Download Reports</h3>
+            <p>Export payroll summary and breakdown</p>
+        </a>
+
+        <a href="specialist_portal.php" class="card">
+            <h3>Manage Specialists</h3>
+            <p>Add specialist details and sessions for payroll calculation</p>
+        </a>
+
+        <a href="view_specialist_payroll.php" class="card">
+            <h3>View Specialist Payroll</h3>
+            <p>View total pay per specialist including 5% withholding tax</p>
+        </a>
+    </div>
+
+    <footer>
+        &copy; <?php echo date("Y"); ?> Neema Hospital Payroll System
+    </footer>
+</body>
+</html>
